@@ -56,3 +56,28 @@ Eg.
 > For example go to `tables.html` file : https://github.com/hsrocks/intermediate_html
 
 > I have added one small example having few characters of _prison break_ in tabular format . Go to prison-break.html file : https://github.com/hsrocks/intermediate_html
+
+***
+
+# HTML Forms
+
+Forms basically let us take input from the user .Eg. To upload the photo, to sign up on gmail/facebook , pick up your favourite color etc.
+
+```
+<form  action="index.html" method="post">
+</form>
+```
+
+**action** : URL where the form data is needed to be send
+
+**method** : The Type of HTTP request method
+
+|Method|Description|
+|------|-----------|
+|GET|The GET method is used to retrieve information from the given server using a given URI. Requests using GET should only be used for data retrieval|
+|HEAD|Similar to GET, except that the server replies with a response line and headers, but no entity-body i.e the data content|
+|POST|The POST method is used when you want to send some data to the server, for example, file update, form data, etc.|
+|PUT|Used to update the content.It is used to update the content resource with the uploaded content.|
+|DELETE|The DELETE method is used to request the server to delete a data at a location specified by the URL|
+|CONNECT|The CONNECT method is used to establish a network connection to a web server over HTTP.|
+|OPTIONS|The OPTIONS method is used by the client to find out the HTTP methods and other options parameter supported by a server.|
