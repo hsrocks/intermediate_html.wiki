@@ -88,9 +88,9 @@ Forms basically let us take input from the user .Eg. To upload the photo, to sig
 |CONNECT|The CONNECT method is used to establish a network connection to a web server over HTTP.|
 |OPTIONS|The OPTIONS method is used by the client to find out the HTTP methods and other options parameter supported by a server.|
 
-# `<input>`
+# `<input>` : 
 
- It goes inside the form tag. It is used to create interactive control in order to accept the data from the user.Their are lot of input tag types but few of them I have shown below  : 
+It goes inside the form tag. It is used to create interactive control in order to accept the data from the user.Their are lot of input tag types but few of them I have shown below  : 
 
 ```
       <input type="text">
