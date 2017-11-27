@@ -63,7 +63,9 @@ Eg.
 
 Forms basically let us take input from the user .Eg. To upload the photo, to sign up on gmail/facebook , pick up your favourite color etc.
 
-# **`<form>`**: Its a container for different types of inputs. The inputs can exist without having inside form but mainly if we want to send the bunch of data together we will use form tag.
+# **`<form>`**:
+
+ Its a container for different types of inputs. The inputs can exist without having inside form but mainly if we want to send the bunch of data together we will use form tag.
 
 ```
 <form  action="index.html" method="post">
