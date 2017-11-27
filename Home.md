@@ -1,0 +1,58 @@
+# HTML Tables
+
+Tables are used to give **tabular representation of data** .It can be 2d or more.
+
+Basic table code : 
+
+```
+<table border="1">
+      <tr>
+        <th>Name</th>
+        <th>Value</th>
+      </tr>
+      <tr>
+        <td>One</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>two</td>
+        <td>2</td>
+      </tr>
+</table>
+```
+
+Here **`<table>`** tag is root tag for table. Inside it we have `<tr>` telling its a table row. Inside row we have <td> which is basically data in a column.Here their are 2 column and 3 rows.
+
+> By default table has no border
+
+Now in HTML 5 the main focus is on semantics . So their are two more headers that we can use to give the table header more meaning:
+
+1. `<thead>` : Tells its has heading of the table.
+2. `<tbody>` : Tells it contains the body of the table.
+
+Eg.
+
+```
+  <table border="1">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>One</td>
+          <td>1</td>
+        </tr>
+        <tr>
+          <td>two</td>
+          <td>2</td>
+        </tr>
+      </tbody>
+    </table>
+```
+
+> For example go to `tables.html` file : https://github.com/hsrocks/intermediate_html
+
+> I have added one small example having few characters of _prison break_ in tabular format . Go to prison-break.html file : https://github.com/hsrocks/intermediate_html
