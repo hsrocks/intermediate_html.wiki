@@ -63,6 +63,8 @@ Eg.
 
 Forms basically let us take input from the user .Eg. To upload the photo, to sign up on gmail/facebook , pick up your favourite color etc.
 
+# **`<form>`**: Its a container for different types of inputs. The inputs can exist without having inside form but mainly if we want to send the bunch of data together we will use form tag.
+
 ```
 <form  action="index.html" method="post">
 </form>
@@ -70,7 +72,11 @@ Forms basically let us take input from the user .Eg. To upload the photo, to sig
 
 **action** : URL where the form data is needed to be send
 
+> By default , if I dont specify the action it will remain at the exact same page where I am and refreshed it
+
 **method** : The Type of HTTP request method
+
+> By default , if I dont specify the method its a GET request
 
 |Method|Description|
 |------|-----------|
@@ -81,3 +87,19 @@ Forms basically let us take input from the user .Eg. To upload the photo, to sig
 |DELETE|The DELETE method is used to request the server to delete a data at a location specified by the URL|
 |CONNECT|The CONNECT method is used to establish a network connection to a web server over HTTP.|
 |OPTIONS|The OPTIONS method is used by the client to find out the HTTP methods and other options parameter supported by a server.|
+
+# `<input>`
+
+ It goes inside the form tag. It is used to create interactive control in order to accept the data from the user.Their are lot of input tag types but few of them I have shown below  : 
+
+```
+      <input type="text">
+      <input type="checkbox">
+      <input type="radio">
+      <input type="search">
+      <input type="date">
+      <input type="file">
+      <input type="color">
+``` 
+
+> Form is a block level element whereas inputs are inline elements
