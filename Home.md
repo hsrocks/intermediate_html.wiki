@@ -123,3 +123,15 @@ This attribute can be used with input tag to set the rule that the given input i
   Username:<input id="username" name ="username" type="text" placeholder="Your name" required>
 </label>
 ```
+
+## input type
+
+This attribute is used to check the type . Suppose our input is email : 
+
+```
+<label>
+   Email Id:<input id="email" name =email type="email" placeholder="Your email id" required>
+</label>
+```
+
+And if I give wrong format like "abndk" it will give some error and I cant submit the form
