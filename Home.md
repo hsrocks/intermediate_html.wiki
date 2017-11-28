@@ -106,4 +106,20 @@ It goes inside the form tag. It is used to create interactive control in order t
 
 > Form is a block level element whereas inputs are inline elements
 
-# `<Label>` : Label allows us to add caption to individual element in our form . Instead of paragraph and other tag ; we use label because they help in making our site accessible. So if someone is visually impaired and they are trying to access our form ; they suppose try to sign up the screen reader software they are using is going to look for label tags.So it will let them know what each part of form corresponds to. Label are also important because they add meaning to the data i.e helps in describing the data.
+# `<Label>` : 
+
+Label allows us to add caption to individual element in our form . Instead of paragraph and other tag ; we use label because they help in making our site accessible. So if someone is visually impaired and they are trying to access our form ; they suppose try to sign up the screen reader software they are using is going to look for label tags.So it will let them know what each part of form corresponds to. Label are also important because they add meaning to the data i.e helps in describing the data.
+
+# HTML5 Form validations
+
+Validation refers to rules and regulation that are needed to be enforced on different part of the form . Eg. password should be 8 character long , email cant be blank etc.
+
+## Required :  
+
+This attribute can be used with input tag to set the rule that the given input is required and cant be empty.
+
+```
+<label>
+  Username:<input id="username" name ="username" type="text" placeholder="Your name" required>
+</label>
+```
