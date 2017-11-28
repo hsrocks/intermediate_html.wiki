@@ -105,3 +105,5 @@ It goes inside the form tag. It is used to create interactive control in order t
 ``` 
 
 > Form is a block level element whereas inputs are inline elements
+
+# `<Label>` : Label allows us to add caption to individual element in our form . Instead of paragraph and other tag ; we use label because they help in making our site accessible. So if someone is visually impaired and they are trying to access our form ; they suppose try to sign up the screen reader software they are using is going to look for label tags.So it will let them know what each part of form corresponds to. Label are also important because they add meaning to the data i.e helps in describing the data.
